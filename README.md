@@ -1,11 +1,11 @@
-<img src="./assets/capa.svg" width="100%" alt="Miguel Leão — desenvolvimento web. Código com garra." />
+<img src="./capa.svg" width="100%" alt="Miguel Leão — desenvolvimento web. Código com garra." />
 
 <p align="center">
-  <a href="https://www.instagram.com/miguelleao_/"><img src="./assets/btn-instagram.svg" height="44" alt="Instagram" /></a>
+  <a href="https://www.instagram.com/miguelleao_/"><img src="./btn-instagram.svg" height="44" alt="Instagram" /></a>
   &nbsp;
-  <a href="https://github.com/MiguelKz/ClientCRM"><img src="./assets/btn-crm.svg" height="44" alt="ClientCRM" /></a>
+  <a href="https://github.com/MiguelKz/ClientCRM"><img src="./btn-crm.svg" height="44" alt="ClientCRM" /></a>
   &nbsp;
-  <a href="https://github.com/MiguelKz?tab=repositories"><img src="./assets/btn-repos.svg" height="44" alt="Repositórios" /></a>
+  <a href="https://github.com/MiguelKz?tab=repositories"><img src="./btn-repos.svg" height="44" alt="Repositórios" /></a>
 </p>
 
 <h3 align="center">E aí, eu sou o Miguel Garcia Leão. 🦁</h3>
@@ -18,12 +18,12 @@
 
 <br />
 
-<img src="./assets/titulo-projeto.svg" width="100%" alt="01 — Em campo: projeto em destaque" />
+<img src="./titulo-projeto.svg" width="100%" alt="01 — Em campo: projeto em destaque" />
 
 <br />
 
 <a href="https://github.com/MiguelKz/ClientCRM">
-  <img src="./assets/vitrine-crm.svg" width="100%" alt="ClientCRM: telas de dashboard e funil de vendas" />
+  <img src="./vitrine-crm.svg" width="100%" alt="ClientCRM: telas de dashboard e funil de vendas" />
 </a>
 
 ### [ClientCRM](https://github.com/MiguelKz/ClientCRM) — gestão de clientes, do primeiro contato à venda
@@ -43,9 +43,9 @@ Um gerenciador de relacionamento que roda inteiro no navegador. **Sem framework,
   <summary><strong>🔍 Ver as telas em tamanho maior</strong></summary>
   <br />
   <p><strong>Dashboard</strong></p>
-  <img src="./assets/crm-dashboard.png" width="100%" alt="Dashboard do ClientCRM com indicadores e gráficos" />
+  <img src="./crm-dashboard.png" width="100%" alt="Dashboard do ClientCRM com indicadores e gráficos" />
   <p><strong>Funil de vendas</strong></p>
-  <img src="./assets/crm-funil.png" width="100%" alt="Funil de vendas do ClientCRM em formato kanban" />
+  <img src="./crm-funil.png" width="100%" alt="Funil de vendas do ClientCRM em formato kanban" />
   <p><sub>Todos os nomes e valores exibidos são dados fictícios de demonstração.</sub></p>
 </details>
 
@@ -63,16 +63,16 @@ Depois é só abrir o arquivo `index.html` no navegador.
 
 <br />
 
-<img src="./assets/titulo-arsenal.svg" width="100%" alt="02 — Arsenal: ferramentas" />
+<img src="./titulo-arsenal.svg" width="100%" alt="02 — Arsenal: ferramentas" />
 
 <br />
 
-<img src="./assets/arsenal.svg" width="100%" alt="Ferramentas: HTML, CSS, JavaScript, Git e GitHub" />
+<img src="./arsenal.svg" width="100%" alt="Ferramentas: HTML, CSS, JavaScript, Git e GitHub" />
 
 <br />
 <br />
 
-<img src="./assets/titulo-contato.svg" width="100%" alt="03 — Chama: contato" />
+<img src="./titulo-contato.svg" width="100%" alt="03 — Chama: contato" />
 
 <p align="center">
   Tem uma ideia, um projeto ou quer trocar conhecimento?<br />
@@ -87,4 +87,4 @@ Depois é só abrir o arquivo `index.html` no navegador.
   <a href="mailto:SEU-EMAIL"><strong>E-mail →</strong></a>
 -->
 
-<img src="./assets/rodape.svg" width="100%" alt="Até a próxima" />
+<img src="./rodape.svg" width="100%" alt="Até a próxima" />
